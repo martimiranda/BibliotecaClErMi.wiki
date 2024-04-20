@@ -1,5 +1,4 @@
-# 📚 BIBLIETI — wiki
-## Centre d'Interès:
+### Centre d'Interès:
 El centre dinterès de la pàgina web senfoca per transmetre una sensació de frescor, naturalitat i vitalitat. Volem que els visitants se sentin immersos en un ambient refrescant i relaxant, com estar envoltats de natura. Disseny minimalista i espaiós, amb molt d'espai en blanc per crear una sensació d'amplitud i frescor. Elements visuals orgànics i suaus, com a formes arrodonides i línies suaus, per reflectir la naturalitat.
 
 ## Look&Feel:
