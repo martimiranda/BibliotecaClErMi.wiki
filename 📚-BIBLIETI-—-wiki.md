@@ -29,3 +29,6 @@ Fonts netes i llegibles, com _Urbanist_ o _Roboto_.
 ![image](https://github.com/martimiranda/BibliotecaClErMi/assets/119882400/30fcf8a8-9069-4361-aefe-c7f40ce1f2b2)
 ***
 ![image](https://github.com/martimiranda/BibliotecaClErMi/assets/119882400/5262f1b7-79e6-439a-b676-679a3a03ebc4)
+
+## Wireframes
+Cliqueu [aquí](https://www.figma.com/file/3GkzdQiepxqDOMOikh47iz/BIBLIETI?type=design&node-id=0-1&mode=design&t=0HlDcDt61986z8pt-0) per veure el _Wireframe_ i el disseny.
